@@ -1,0 +1,178 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Operations Version="1.0" xmlns="http://schemas.microsoft.com/sqlserver/dac/Serialization/2012/02">
+  <Operation Name="Rename Refactor" Key="31159cc4-4a2f-4175-9cf0-5cd87bbed7f6" ChangeDateTime="01/30/2023 05:41:28">
+    <Property Name="ElementName" Value="[dbo].[ACCOUNT].[CreateDate]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[ACCOUNT]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="CreatedDate" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="f223feda-16df-418c-9f87-bbf23b7613cd" ChangeDateTime="01/30/2023 05:58:10">
+    <Property Name="ElementName" Value="[dbo].[CART].[Id]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[CART]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="AuthUserID" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="e673152b-cc53-42e0-99e5-2c7c9eb33c97" ChangeDateTime="01/30/2023 15:28:40">
+    <Property Name="ElementName" Value="[dbo].[ORDER].[Cashier]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[ORDER]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="Cash" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="032a2cb9-8b03-4742-8fe3-9be223035482" ChangeDateTime="02/02/2023 07:15:54">
+    <Property Name="ElementName" Value="[dbo].[ACCOUNT].[AuthUserId]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[ACCOUNT]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="Username" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="3c33fafe-cb47-4ad3-a728-6b892dfdc678" ChangeDateTime="02/09/2023 17:05:16">
+    <Property Name="ElementName" Value="[dbo].[PRODUCT].[Company]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[PRODUCT]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="CompanyID" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="f361b86a-2ff2-4471-9a5b-d539d20f23dc" ChangeDateTime="02/09/2023 17:05:33">
+    <Property Name="ElementName" Value="[dbo].[PRODUCT].[Need]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[PRODUCT]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="NeedID" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="e3974144-1b3f-49c5-bf0d-a5f4deb51109" ChangeDateTime="02/13/2023 03:53:23">
+    <Property Name="ElementName" Value="[dbo].[PRODUCT].[CompanyID]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[PRODUCT]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="Company" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="8defad31-48a2-47a8-a0e0-c63023e6147e" ChangeDateTime="02/13/2023 03:54:12">
+    <Property Name="ElementName" Value="[dbo].[LAPTOP].[[Company]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[LAPTOP]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="Company" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="0b284b4d-0f59-4cc0-8bfb-5f2746e41372" ChangeDateTime="02/14/2023 05:55:07">
+    <Property Name="ElementName" Value="[dbo].[PCHARDDISK].[Graphic]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[PCHARDDISK]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="Connect" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="eca36b31-c5d4-47b2-9648-4ce93144fcf3" ChangeDateTime="02/14/2023 05:55:33">
+    <Property Name="ElementName" Value="[dbo].[PCHARDDISK].[Need]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[PCHARDDISK]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="Type" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="e006f21d-5695-48d3-9e16-7e97741711fe" ChangeDateTime="02/14/2023 05:59:16">
+    <Property Name="ElementName" Value="[dbo].[PCCPU].[CPU]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[PCCPU]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="Socket" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="d160b743-cfd6-4747-9eea-fd1d658c880c" ChangeDateTime="02/14/2023 06:00:16">
+    <Property Name="ElementName" Value="[dbo].[VGA].[CPU]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[VGA]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="Chip" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="8ab276ae-217a-43bb-973b-6950b1fb97c4" ChangeDateTime="02/14/2023 06:00:31">
+    <Property Name="ElementName" Value="[dbo].[VGA].[RAM]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[VGA]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="Chipset" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="5387f3dd-feb3-44a1-a78b-ce9f3fbfdcd4" ChangeDateTime="02/14/2023 06:00:40">
+    <Property Name="ElementName" Value="[dbo].[VGA].[Storage]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[VGA]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="VRAM" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="8500146e-7580-4c7b-ab62-0432fc3bece6" ChangeDateTime="02/14/2023 06:00:50">
+    <Property Name="ElementName" Value="[dbo].[VGA].[Graphic]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[VGA]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="Gen" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="e89681df-998c-4a8d-a94c-bd5922549621" ChangeDateTime="02/14/2023 06:14:22">
+    <Property Name="ElementName" Value="[dbo].[ACCOUNT].[CreatedDate]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[ACCOUNT]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="Birthday" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="84d2c60c-abf9-426d-9e45-2d4410080ad1" ChangeDateTime="02/14/2023 12:22:56">
+    <Property Name="ElementName" Value="[dbo].[ORDER].[Status]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[ORDER]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="StaffID" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="043428ca-126a-4589-81b3-8aa2a8abebee" ChangeDateTime="02/14/2023 12:30:26">
+    <Property Name="ElementName" Value="[dbo].[ORDER].[Date]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[ORDER]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="PurchasedTime" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="7259165d-a0dd-4aa9-b766-b98e6ae89f11" ChangeDateTime="02/21/2023 15:26:42">
+    <Property Name="ElementName" Value="[dbo].[ACCOUNT].[Gender]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[ACCOUNT]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="Gender" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="cf707379-ef77-4072-836e-0593ab48da91" ChangeDateTime="02/21/2023 15:33:16">
+    <Property Name="ElementName" Value="[dbo].[ORDER_PRODUCT].[Warranty: nvarchar(50)]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[ORDER_PRODUCT]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="Warranty" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="8002b21c-6bbc-4e07-b765-cae9ac315240" ChangeDateTime="02/21/2023 15:35:42">
+    <Property Name="ElementName" Value="[dbo].[COMBO].[EndDate]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[COMBO]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="SellPrice" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="ac5fa8e3-08ae-4e1d-a5f6-4a9d89ff6848" ChangeDateTime="02/21/2023 15:36:47">
+    <Property Name="ElementName" Value="[dbo].[COMBO_PRODUCT].[Id]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[COMBO_PRODUCT]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="ComboId" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="e361845b-dd93-4ff5-b8c7-ef2e1ecdc0b6" ChangeDateTime="03/12/2023 09:10:18">
+    <Property Name="ElementName" Value="[dbo].[COMBO].[SellPrice]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[COMBO]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="Discount" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="d50417c7-acd4-4184-a1cf-4a6b78fc12df" ChangeDateTime="03/27/2023 06:18:04">
+    <Property Name="ElementName" Value="[dbo].[BILL].[Phone nvarchar(30)]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[BILL]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="Phone" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="0d275985-f7bc-422c-986f-13e2b75551f2" ChangeDateTime="04/12/2023 16:34:44">
+    <Property Name="ElementName" Value="[dbo].[BILL_COMBO].[Phone nvarchar(30)]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[BILL_COMBO]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="Phone" />
+  </Operation>
+</Operations>
